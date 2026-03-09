@@ -1,0 +1,10 @@
+{
+  "name": "capistrano",
+  "description": "A deployment automation tool built on Ruby, Rake, and SSH.",
+  "targetUser": "",
+  "monetization": "",
+  "score": 99,
+  "builtBy": "War Machine — NeuraFinity 14-Agent System",
+  "builtAt": "2026-03-09T14:05:04.014Z",
+  "repository": "https://github.com/malikmuhammadsaadshafiq-dev/capistrano"
+}
